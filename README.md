@@ -86,7 +86,7 @@ On the standard Iris data, Setosa is usually separated cleanly, while Versicolor
 
 ## Author
 
-Your Name
+Thirumurugan B
 
 ## License
 
